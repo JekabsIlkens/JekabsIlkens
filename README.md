@@ -1,19 +1,27 @@
 ## **My journey as a developer**
 
-**Computer Science | [University of Latvia](https://eztf.lu.lv/) | (09/2020 - 07/2024)**
-- College Degree in Software Engineering - (completed)
-- Bachelor's Degree in Software Engineering - (2 out of 3 semesters)
+**Computer Science | [University of Latvia](https://eztf.lu.lv/) | (Sep 2020 - Jul 2024)**
+- College Degree in Software Engineering - Fully completed.
+- Bachelor's Degree in Software Engineering - Completed 2 of 3 semesters (degree not finished).
 
-**.NET Developer | [Sapiens Software Solutions](https://sapiens.com/) | (04/2022 - 04/2023)**
-- Enhanced [Aviva](https://www.aviva.co.uk/) **motor insurance systems** using **.NET**, **ASP.NET**, and **Microsoft SQL Server**.
-- Built, optimized and tested **RESTful APIs** using **Swagger**, **Postman** and other technologies.
-- Performed **unit testing** and **functional testing** using **xUnit** and **Selenium WebDriver**.
-- Collaborated across international teams and gained valuable experience in the **FinTech industry**.
+**Full-Stack Developer (C# / .NET) | [Sapiens Software Solutions](https://sapiens.com/) | (Apr 2022 - Mar 2023)**
+<br>
+Worked as a contractor through Finserio on motor insurance systems for Aviva, a major UK insurer.
+- Enhanced existing insurance systems using C#, ASP.NET and Microsoft SQL Server.
+- Built, optimized and tested REST APIs, using tools such as Swagger and Postman.
+- Wrote unit tests with xUnit and functional tests with Selenium WebDriver.
+- Collaborated with international teams and gained experience in the FinTech industry.
 
-**Laravel Developer | [iConcept](https://iconcept.lv/) | (12/2024 - present)**
-- **Full-stack development** for a diverse range of business systems, mobile apps and websites.
-- **RESTful API development** using **Laravel**, **Spatie**, **Sanctum**, **Redis**, **MySQL** and other technologies.
-- **Customer Relationship Management (CRM) system development** using **Laravel**, **Breeze**, **Livewire** and **Flux**.
+**Full-Stack Developer (PHP / Laravel) | [iConcept](https://iconcept.lv/) | (Dec 2024 - Present)**
+<br>
+I was the main backend developer of a loyalty system for a Latvian retail chain. 
+- REST API for the mobile app and customer portal: registration, loyalty cards, discounts and coupons.
+- REST API for the store tills: customer identification, purchase processing, discount calculation and e-receipts.
+- Product data synchronization with the client's ERP systems and partner catalogues.
+- CRM admin panel for the client's staff.
+- Production support: investigating and fixing issues together with the client and till system vendors.
+- Improving the system and gradually upgrading it to the latest Laravel and PHP versions.
+- Automated tests, CI/CD setup and API documentation.
 
 ## **Languages and tools**
 
